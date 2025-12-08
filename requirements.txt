@@ -1,3 +1,5 @@
 requests
 kiteconnect
 redis
+tradingview-screener 
+pandas

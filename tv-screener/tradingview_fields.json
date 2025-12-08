@@ -1,0 +1,5795 @@
+{
+  "total_fields": 1158,
+  "fields": [
+    {
+      "name": "is_primary",
+      "display_name": "Primary Listing",
+      "type": "bool"
+    },
+    {
+      "name": "active_symbol",
+      "display_name": "Current trading day",
+      "type": "bool"
+    },
+    {
+      "name": "index",
+      "display_name": "Index",
+      "type": "text"
+    },
+    {
+      "name": "earnings_per_share_basic_ttm",
+      "display_name": "Basic EPS (TTM)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "change",
+      "display_name": "Change %",
+      "type": "percent"
+    },
+    {
+      "name": "change|1",
+      "display_name": "Change %",
+      "type": "percent"
+    },
+    {
+      "name": "change|5",
+      "display_name": "Change %",
+      "type": "percent"
+    },
+    {
+      "name": "change|15",
+      "display_name": "Change %",
+      "type": "percent"
+    },
+    {
+      "name": "change|30",
+      "display_name": "Change %",
+      "type": "percent"
+    },
+    {
+      "name": "change|60",
+      "display_name": "Change %",
+      "type": "percent"
+    },
+    {
+      "name": "change|120",
+      "display_name": "Change %",
+      "type": "percent"
+    },
+    {
+      "name": "change|240",
+      "display_name": "Change %",
+      "type": "percent"
+    },
+    {
+      "name": "change|1W",
+      "display_name": "Change %",
+      "type": "percent"
+    },
+    {
+      "name": "change|1M",
+      "display_name": "Change %",
+      "type": "percent"
+    },
+    {
+      "name": "change_abs",
+      "display_name": "Change",
+      "type": "price"
+    },
+    {
+      "name": "change_abs|1",
+      "display_name": "Change",
+      "type": "price"
+    },
+    {
+      "name": "change_abs|5",
+      "display_name": "Change",
+      "type": "price"
+    },
+    {
+      "name": "change_abs|15",
+      "display_name": "Change",
+      "type": "price"
+    },
+    {
+      "name": "change_abs|30",
+      "display_name": "Change",
+      "type": "price"
+    },
+    {
+      "name": "change_abs|60",
+      "display_name": "Change",
+      "type": "price"
+    },
+    {
+      "name": "change_abs|120",
+      "display_name": "Change",
+      "type": "price"
+    },
+    {
+      "name": "change_abs|240",
+      "display_name": "Change",
+      "type": "price"
+    },
+    {
+      "name": "change_abs|1W",
+      "display_name": "Change",
+      "type": "price"
+    },
+    {
+      "name": "change_abs|1M",
+      "display_name": "Change",
+      "type": "price"
+    },
+    {
+      "name": "market_cap_basic",
+      "display_name": "Market Capitalization",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "number_of_employees",
+      "display_name": "Number of Employees",
+      "type": "number"
+    },
+    {
+      "name": "close",
+      "display_name": "Price",
+      "type": "price"
+    },
+    {
+      "name": "close|1",
+      "display_name": "Price",
+      "type": "price"
+    },
+    {
+      "name": "close|5",
+      "display_name": "Price",
+      "type": "price"
+    },
+    {
+      "name": "close|15",
+      "display_name": "Price",
+      "type": "price"
+    },
+    {
+      "name": "close|30",
+      "display_name": "Price",
+      "type": "price"
+    },
+    {
+      "name": "close|60",
+      "display_name": "Price",
+      "type": "price"
+    },
+    {
+      "name": "close|120",
+      "display_name": "Price",
+      "type": "price"
+    },
+    {
+      "name": "close|240",
+      "display_name": "Price",
+      "type": "price"
+    },
+    {
+      "name": "close|1W",
+      "display_name": "Price",
+      "type": "price"
+    },
+    {
+      "name": "close|1M",
+      "display_name": "Price",
+      "type": "price"
+    },
+    {
+      "name": "price_earnings_ttm",
+      "display_name": "Price to Earnings Ratio (TTM)",
+      "type": "number"
+    },
+    {
+      "name": "sector",
+      "display_name": "Group",
+      "type": "text"
+    },
+    {
+      "name": "Recommend.All",
+      "display_name": "Technical Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.All|1",
+      "display_name": "Technical Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.All|5",
+      "display_name": "Technical Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.All|15",
+      "display_name": "Technical Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.All|30",
+      "display_name": "Technical Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.All|60",
+      "display_name": "Technical Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.All|120",
+      "display_name": "Technical Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.All|240",
+      "display_name": "Technical Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.All|1W",
+      "display_name": "Technical Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.All|1M",
+      "display_name": "Technical Rating",
+      "type": "number"
+    },
+    {
+      "name": "volume",
+      "display_name": "Volume",
+      "type": "number"
+    },
+    {
+      "name": "volume|1",
+      "display_name": "Volume",
+      "type": "number"
+    },
+    {
+      "name": "volume|5",
+      "display_name": "Volume",
+      "type": "number"
+    },
+    {
+      "name": "volume|15",
+      "display_name": "Volume",
+      "type": "number"
+    },
+    {
+      "name": "volume|30",
+      "display_name": "Volume",
+      "type": "number"
+    },
+    {
+      "name": "volume|60",
+      "display_name": "Volume",
+      "type": "number"
+    },
+    {
+      "name": "volume|120",
+      "display_name": "Volume",
+      "type": "number"
+    },
+    {
+      "name": "volume|240",
+      "display_name": "Volume",
+      "type": "number"
+    },
+    {
+      "name": "volume|1W",
+      "display_name": "Volume",
+      "type": "number"
+    },
+    {
+      "name": "volume|1M",
+      "display_name": "Volume",
+      "type": "number"
+    },
+    {
+      "name": "Value.Traded",
+      "display_name": "Volume*Price",
+      "type": "number"
+    },
+    {
+      "name": "Value.Traded|1",
+      "display_name": "Volume*Price",
+      "type": "number"
+    },
+    {
+      "name": "Value.Traded|5",
+      "display_name": "Volume*Price",
+      "type": "number"
+    },
+    {
+      "name": "Value.Traded|15",
+      "display_name": "Volume*Price",
+      "type": "number"
+    },
+    {
+      "name": "Value.Traded|30",
+      "display_name": "Volume*Price",
+      "type": "number"
+    },
+    {
+      "name": "Value.Traded|60",
+      "display_name": "Volume*Price",
+      "type": "number"
+    },
+    {
+      "name": "Value.Traded|120",
+      "display_name": "Volume*Price",
+      "type": "number"
+    },
+    {
+      "name": "Value.Traded|240",
+      "display_name": "Volume*Price",
+      "type": "number"
+    },
+    {
+      "name": "Value.Traded|1W",
+      "display_name": "Volume*Price",
+      "type": "number"
+    },
+    {
+      "name": "Value.Traded|1M",
+      "display_name": "Volume*Price",
+      "type": "number"
+    },
+    {
+      "name": "High.1M",
+      "display_name": "1-Month High",
+      "type": "number"
+    },
+    {
+      "name": "Low.1M",
+      "display_name": "1-Month Low",
+      "type": "number"
+    },
+    {
+      "name": "beta_1_year",
+      "display_name": "1-Year Beta",
+      "type": "number"
+    },
+    {
+      "name": "High.3M",
+      "display_name": "3-Month High",
+      "type": "number"
+    },
+    {
+      "name": "Low.3M",
+      "display_name": "3-Month Low",
+      "type": "number"
+    },
+    {
+      "name": "Perf.3M",
+      "display_name": "3-Month Performance",
+      "type": "number"
+    },
+    {
+      "name": "Perf.5Y",
+      "display_name": "5Y Performance",
+      "type": "number"
+    },
+    {
+      "name": "High.6M",
+      "display_name": "6-Month High",
+      "type": "number"
+    },
+    {
+      "name": "Low.6M",
+      "display_name": "6-Month Low",
+      "type": "number"
+    },
+    {
+      "name": "Perf.6M",
+      "display_name": "6-Month Performance",
+      "type": "number"
+    },
+    {
+      "name": "price_52_week_high",
+      "display_name": "52 Week High",
+      "type": "number"
+    },
+    {
+      "name": "price_52_week_low",
+      "display_name": "52 Week Low",
+      "type": "number"
+    },
+    {
+      "name": "High.All",
+      "display_name": "All Time High",
+      "type": "number"
+    },
+    {
+      "name": "Low.All",
+      "display_name": "All Time Low",
+      "type": "number"
+    },
+    {
+      "name": "Perf.All",
+      "display_name": "All Time Performance",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Down",
+      "display_name": "Aroon Down (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Down|1",
+      "display_name": "Aroon Down (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Down|5",
+      "display_name": "Aroon Down (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Down|15",
+      "display_name": "Aroon Down (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Down|30",
+      "display_name": "Aroon Down (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Down|60",
+      "display_name": "Aroon Down (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Down|120",
+      "display_name": "Aroon Down (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Down|240",
+      "display_name": "Aroon Down (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Down|1W",
+      "display_name": "Aroon Down (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Down|1M",
+      "display_name": "Aroon Down (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Up",
+      "display_name": "Aroon Up (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Up|1",
+      "display_name": "Aroon Up (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Up|5",
+      "display_name": "Aroon Up (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Up|15",
+      "display_name": "Aroon Up (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Up|30",
+      "display_name": "Aroon Up (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Up|60",
+      "display_name": "Aroon Up (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Up|120",
+      "display_name": "Aroon Up (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Up|240",
+      "display_name": "Aroon Up (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Up|1W",
+      "display_name": "Aroon Up (14)",
+      "type": "number"
+    },
+    {
+      "name": "Aroon.Up|1M",
+      "display_name": "Aroon Up (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADR",
+      "display_name": "Average Day Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADR|1",
+      "display_name": "Average Day Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADR|5",
+      "display_name": "Average Day Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADR|15",
+      "display_name": "Average Day Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADR|30",
+      "display_name": "Average Day Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADR|60",
+      "display_name": "Average Day Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADR|120",
+      "display_name": "Average Day Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADR|240",
+      "display_name": "Average Day Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADR|1W",
+      "display_name": "Average Day Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADR|1M",
+      "display_name": "Average Day Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX",
+      "display_name": "Average Directional Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX|1",
+      "display_name": "Average Directional Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX|5",
+      "display_name": "Average Directional Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX|15",
+      "display_name": "Average Directional Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX|30",
+      "display_name": "Average Directional Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX|60",
+      "display_name": "Average Directional Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX|120",
+      "display_name": "Average Directional Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX|240",
+      "display_name": "Average Directional Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX|1W",
+      "display_name": "Average Directional Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX|1M",
+      "display_name": "Average Directional Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "ATR",
+      "display_name": "Average True Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ATR|1",
+      "display_name": "Average True Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ATR|5",
+      "display_name": "Average True Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ATR|15",
+      "display_name": "Average True Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ATR|30",
+      "display_name": "Average True Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ATR|60",
+      "display_name": "Average True Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ATR|120",
+      "display_name": "Average True Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ATR|240",
+      "display_name": "Average True Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ATR|1W",
+      "display_name": "Average True Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "ATR|1M",
+      "display_name": "Average True Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_10d_calc",
+      "display_name": "Average Volume (10 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_10d_calc|1",
+      "display_name": "Average Volume (10 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_10d_calc|5",
+      "display_name": "Average Volume (10 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_10d_calc|15",
+      "display_name": "Average Volume (10 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_10d_calc|30",
+      "display_name": "Average Volume (10 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_10d_calc|60",
+      "display_name": "Average Volume (10 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_10d_calc|120",
+      "display_name": "Average Volume (10 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_10d_calc|240",
+      "display_name": "Average Volume (10 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_10d_calc|1W",
+      "display_name": "Average Volume (10 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_10d_calc|1M",
+      "display_name": "Average Volume (10 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_30d_calc",
+      "display_name": "Average Volume (30 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_30d_calc|1",
+      "display_name": "Average Volume (30 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_30d_calc|5",
+      "display_name": "Average Volume (30 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_30d_calc|15",
+      "display_name": "Average Volume (30 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_30d_calc|30",
+      "display_name": "Average Volume (30 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_30d_calc|60",
+      "display_name": "Average Volume (30 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_30d_calc|120",
+      "display_name": "Average Volume (30 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_30d_calc|240",
+      "display_name": "Average Volume (30 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_30d_calc|1W",
+      "display_name": "Average Volume (30 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_30d_calc|1M",
+      "display_name": "Average Volume (30 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_60d_calc",
+      "display_name": "Average Volume (60 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_60d_calc|1",
+      "display_name": "Average Volume (60 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_60d_calc|5",
+      "display_name": "Average Volume (60 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_60d_calc|15",
+      "display_name": "Average Volume (60 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_60d_calc|30",
+      "display_name": "Average Volume (60 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_60d_calc|60",
+      "display_name": "Average Volume (60 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_60d_calc|120",
+      "display_name": "Average Volume (60 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_60d_calc|240",
+      "display_name": "Average Volume (60 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_60d_calc|1W",
+      "display_name": "Average Volume (60 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_60d_calc|1M",
+      "display_name": "Average Volume (60 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_90d_calc",
+      "display_name": "Average Volume (90 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_90d_calc|1",
+      "display_name": "Average Volume (90 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_90d_calc|5",
+      "display_name": "Average Volume (90 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_90d_calc|15",
+      "display_name": "Average Volume (90 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_90d_calc|30",
+      "display_name": "Average Volume (90 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_90d_calc|60",
+      "display_name": "Average Volume (90 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_90d_calc|120",
+      "display_name": "Average Volume (90 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_90d_calc|240",
+      "display_name": "Average Volume (90 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_90d_calc|1W",
+      "display_name": "Average Volume (90 day)",
+      "type": "number"
+    },
+    {
+      "name": "average_volume_90d_calc|1M",
+      "display_name": "Average Volume (90 day)",
+      "type": "number"
+    },
+    {
+      "name": "AO",
+      "display_name": "Awesome Oscillator",
+      "type": "number"
+    },
+    {
+      "name": "AO|1",
+      "display_name": "Awesome Oscillator",
+      "type": "number"
+    },
+    {
+      "name": "AO|5",
+      "display_name": "Awesome Oscillator",
+      "type": "number"
+    },
+    {
+      "name": "AO|15",
+      "display_name": "Awesome Oscillator",
+      "type": "number"
+    },
+    {
+      "name": "AO|30",
+      "display_name": "Awesome Oscillator",
+      "type": "number"
+    },
+    {
+      "name": "AO|60",
+      "display_name": "Awesome Oscillator",
+      "type": "number"
+    },
+    {
+      "name": "AO|120",
+      "display_name": "Awesome Oscillator",
+      "type": "number"
+    },
+    {
+      "name": "AO|240",
+      "display_name": "Awesome Oscillator",
+      "type": "number"
+    },
+    {
+      "name": "AO|1W",
+      "display_name": "Awesome Oscillator",
+      "type": "number"
+    },
+    {
+      "name": "AO|1M",
+      "display_name": "Awesome Oscillator",
+      "type": "number"
+    },
+    {
+      "name": "basic_eps_net_income",
+      "display_name": "Basic EPS (FY)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "BB.lower",
+      "display_name": "Bollinger Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.lower|1",
+      "display_name": "Bollinger Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.lower|5",
+      "display_name": "Bollinger Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.lower|15",
+      "display_name": "Bollinger Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.lower|30",
+      "display_name": "Bollinger Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.lower|60",
+      "display_name": "Bollinger Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.lower|120",
+      "display_name": "Bollinger Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.lower|240",
+      "display_name": "Bollinger Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.lower|1W",
+      "display_name": "Bollinger Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.lower|1M",
+      "display_name": "Bollinger Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.upper",
+      "display_name": "Bollinger Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.upper|1",
+      "display_name": "Bollinger Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.upper|5",
+      "display_name": "Bollinger Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.upper|15",
+      "display_name": "Bollinger Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.upper|30",
+      "display_name": "Bollinger Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.upper|60",
+      "display_name": "Bollinger Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.upper|120",
+      "display_name": "Bollinger Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.upper|240",
+      "display_name": "Bollinger Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.upper|1W",
+      "display_name": "Bollinger Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BB.upper|1M",
+      "display_name": "Bollinger Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "BBPower",
+      "display_name": "Bull Bear Power",
+      "type": "number"
+    },
+    {
+      "name": "BBPower|1",
+      "display_name": "Bull Bear Power",
+      "type": "number"
+    },
+    {
+      "name": "BBPower|5",
+      "display_name": "Bull Bear Power",
+      "type": "number"
+    },
+    {
+      "name": "BBPower|15",
+      "display_name": "Bull Bear Power",
+      "type": "number"
+    },
+    {
+      "name": "BBPower|30",
+      "display_name": "Bull Bear Power",
+      "type": "number"
+    },
+    {
+      "name": "BBPower|60",
+      "display_name": "Bull Bear Power",
+      "type": "number"
+    },
+    {
+      "name": "BBPower|120",
+      "display_name": "Bull Bear Power",
+      "type": "number"
+    },
+    {
+      "name": "BBPower|240",
+      "display_name": "Bull Bear Power",
+      "type": "number"
+    },
+    {
+      "name": "BBPower|1W",
+      "display_name": "Bull Bear Power",
+      "type": "number"
+    },
+    {
+      "name": "BBPower|1M",
+      "display_name": "Bull Bear Power",
+      "type": "number"
+    },
+    {
+      "name": "cash_n_short_term_invest_fy",
+      "display_name": "Cash and short term investments (FY)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "cash_n_short_term_invest_fq",
+      "display_name": "Cash and short term investments (MRQ)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "cash_n_equivalents_fy",
+      "display_name": "Cash & Equivalents (FY)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "cash_n_equivalents_fq",
+      "display_name": "Cash & Equivalents (MRQ)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "ChaikinMoneyFlow",
+      "display_name": "Chaikin Money Flow (20)",
+      "type": "number"
+    },
+    {
+      "name": "ChaikinMoneyFlow|1",
+      "display_name": "Chaikin Money Flow (20)",
+      "type": "number"
+    },
+    {
+      "name": "ChaikinMoneyFlow|5",
+      "display_name": "Chaikin Money Flow (20)",
+      "type": "number"
+    },
+    {
+      "name": "ChaikinMoneyFlow|15",
+      "display_name": "Chaikin Money Flow (20)",
+      "type": "number"
+    },
+    {
+      "name": "ChaikinMoneyFlow|30",
+      "display_name": "Chaikin Money Flow (20)",
+      "type": "number"
+    },
+    {
+      "name": "ChaikinMoneyFlow|60",
+      "display_name": "Chaikin Money Flow (20)",
+      "type": "number"
+    },
+    {
+      "name": "ChaikinMoneyFlow|120",
+      "display_name": "Chaikin Money Flow (20)",
+      "type": "number"
+    },
+    {
+      "name": "ChaikinMoneyFlow|240",
+      "display_name": "Chaikin Money Flow (20)",
+      "type": "number"
+    },
+    {
+      "name": "ChaikinMoneyFlow|1W",
+      "display_name": "Chaikin Money Flow (20)",
+      "type": "number"
+    },
+    {
+      "name": "ChaikinMoneyFlow|1M",
+      "display_name": "Chaikin Money Flow (20)",
+      "type": "number"
+    },
+    {
+      "name": "change_from_open",
+      "display_name": "Change from Open %",
+      "type": "percent"
+    },
+    {
+      "name": "change_from_open|1",
+      "display_name": "Change from Open %",
+      "type": "percent"
+    },
+    {
+      "name": "change_from_open|5",
+      "display_name": "Change from Open %",
+      "type": "percent"
+    },
+    {
+      "name": "change_from_open|15",
+      "display_name": "Change from Open %",
+      "type": "percent"
+    },
+    {
+      "name": "change_from_open|30",
+      "display_name": "Change from Open %",
+      "type": "percent"
+    },
+    {
+      "name": "change_from_open|60",
+      "display_name": "Change from Open %",
+      "type": "percent"
+    },
+    {
+      "name": "change_from_open|120",
+      "display_name": "Change from Open %",
+      "type": "percent"
+    },
+    {
+      "name": "change_from_open|240",
+      "display_name": "Change from Open %",
+      "type": "percent"
+    },
+    {
+      "name": "change_from_open|1W",
+      "display_name": "Change from Open %",
+      "type": "percent"
+    },
+    {
+      "name": "change_from_open|1M",
+      "display_name": "Change from Open %",
+      "type": "percent"
+    },
+    {
+      "name": "change_from_open_abs",
+      "display_name": "Change from Open",
+      "type": "price"
+    },
+    {
+      "name": "change_from_open_abs|1",
+      "display_name": "Change from Open",
+      "type": "price"
+    },
+    {
+      "name": "change_from_open_abs|5",
+      "display_name": "Change from Open",
+      "type": "price"
+    },
+    {
+      "name": "change_from_open_abs|15",
+      "display_name": "Change from Open",
+      "type": "price"
+    },
+    {
+      "name": "change_from_open_abs|30",
+      "display_name": "Change from Open",
+      "type": "price"
+    },
+    {
+      "name": "change_from_open_abs|60",
+      "display_name": "Change from Open",
+      "type": "price"
+    },
+    {
+      "name": "change_from_open_abs|120",
+      "display_name": "Change from Open",
+      "type": "price"
+    },
+    {
+      "name": "change_from_open_abs|240",
+      "display_name": "Change from Open",
+      "type": "price"
+    },
+    {
+      "name": "change_from_open_abs|1W",
+      "display_name": "Change from Open",
+      "type": "price"
+    },
+    {
+      "name": "change_from_open_abs|1M",
+      "display_name": "Change from Open",
+      "type": "price"
+    },
+    {
+      "name": "CCI20",
+      "display_name": "Commodity Channel Index (20)",
+      "type": "number"
+    },
+    {
+      "name": "CCI20|1",
+      "display_name": "Commodity Channel Index (20)",
+      "type": "number"
+    },
+    {
+      "name": "CCI20|5",
+      "display_name": "Commodity Channel Index (20)",
+      "type": "number"
+    },
+    {
+      "name": "CCI20|15",
+      "display_name": "Commodity Channel Index (20)",
+      "type": "number"
+    },
+    {
+      "name": "CCI20|30",
+      "display_name": "Commodity Channel Index (20)",
+      "type": "number"
+    },
+    {
+      "name": "CCI20|60",
+      "display_name": "Commodity Channel Index (20)",
+      "type": "number"
+    },
+    {
+      "name": "CCI20|120",
+      "display_name": "Commodity Channel Index (20)",
+      "type": "number"
+    },
+    {
+      "name": "CCI20|240",
+      "display_name": "Commodity Channel Index (20)",
+      "type": "number"
+    },
+    {
+      "name": "CCI20|1W",
+      "display_name": "Commodity Channel Index (20)",
+      "type": "number"
+    },
+    {
+      "name": "CCI20|1M",
+      "display_name": "Commodity Channel Index (20)",
+      "type": "number"
+    },
+    {
+      "name": "country",
+      "display_name": "Region",
+      "type": "text"
+    },
+    {
+      "name": "current_ratio",
+      "display_name": "Current Ratio (MRQ)",
+      "type": "number"
+    },
+    {
+      "name": "debt_to_equity",
+      "display_name": "Debt to Equity Ratio (MRQ)",
+      "type": "number"
+    },
+    {
+      "name": "dividends_paid",
+      "display_name": "Dividends Paid (FY)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "dps_common_stock_prim_issue_yoy_growth_fy",
+      "display_name": "Dividends per share (Annual YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "dps_common_stock_prim_issue_fy",
+      "display_name": "Dividends per Share (FY)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "dividends_per_share_fq",
+      "display_name": "Dividends per Share (MRQ)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "dividend_yield_recent",
+      "display_name": "Dividend Yield Forward",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Lower",
+      "display_name": "Donchian Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Lower|1",
+      "display_name": "Donchian Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Lower|5",
+      "display_name": "Donchian Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Lower|15",
+      "display_name": "Donchian Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Lower|30",
+      "display_name": "Donchian Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Lower|60",
+      "display_name": "Donchian Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Lower|120",
+      "display_name": "Donchian Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Lower|240",
+      "display_name": "Donchian Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Lower|1W",
+      "display_name": "Donchian Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Lower|1M",
+      "display_name": "Donchian Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Upper",
+      "display_name": "Donchian Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Upper|1",
+      "display_name": "Donchian Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Upper|5",
+      "display_name": "Donchian Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Upper|15",
+      "display_name": "Donchian Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Upper|30",
+      "display_name": "Donchian Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Upper|60",
+      "display_name": "Donchian Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Upper|120",
+      "display_name": "Donchian Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Upper|240",
+      "display_name": "Donchian Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Upper|1W",
+      "display_name": "Donchian Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "DonchCh20.Upper|1M",
+      "display_name": "Donchian Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "ebitda_yoy_growth_fy",
+      "display_name": "EBITDA (Annual YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "ebitda_qoq_growth_fq",
+      "display_name": "EBITDA (Quarterly QoQ Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "ebitda_yoy_growth_fq",
+      "display_name": "EBITDA (Quarterly YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "ebitda",
+      "display_name": "EBITDA (TTM)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "ebitda_yoy_growth_ttm",
+      "display_name": "EBITDA (TTM YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "enterprise_value_ebitda_ttm",
+      "display_name": "Enterprise Value/EBITDA (TTM)",
+      "type": "number"
+    },
+    {
+      "name": "enterprise_value_fq",
+      "display_name": "Enterprise Value (MRQ)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "earnings_per_share_diluted_yoy_growth_fy",
+      "display_name": "EPS Diluted (Annual YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "last_annual_eps",
+      "display_name": "EPS Diluted (FY)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "earnings_per_share_fq",
+      "display_name": "EPS Diluted (MRQ)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "earnings_per_share_diluted_qoq_growth_fq",
+      "display_name": "EPS Diluted (Quarterly QoQ Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "earnings_per_share_diluted_yoy_growth_fq",
+      "display_name": "EPS Diluted (Quarterly YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "earnings_per_share_diluted_ttm",
+      "display_name": "EPS Diluted (TTM)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "earnings_per_share_diluted_yoy_growth_ttm",
+      "display_name": "EPS Diluted (TTM YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "earnings_per_share_forecast_next_fq",
+      "display_name": "EPS Forecast (MRQ)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "exchange",
+      "display_name": "Exchange",
+      "type": "text"
+    },
+    {
+      "name": "EMA5",
+      "display_name": "Exponential Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "EMA5|1",
+      "display_name": "Exponential Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "EMA5|5",
+      "display_name": "Exponential Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "EMA5|15",
+      "display_name": "Exponential Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "EMA5|30",
+      "display_name": "Exponential Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "EMA5|60",
+      "display_name": "Exponential Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "EMA5|120",
+      "display_name": "Exponential Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "EMA5|240",
+      "display_name": "Exponential Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "EMA5|1W",
+      "display_name": "Exponential Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "EMA5|1M",
+      "display_name": "Exponential Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "EMA10",
+      "display_name": "Exponential Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "EMA10|1",
+      "display_name": "Exponential Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "EMA10|5",
+      "display_name": "Exponential Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "EMA10|15",
+      "display_name": "Exponential Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "EMA10|30",
+      "display_name": "Exponential Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "EMA10|60",
+      "display_name": "Exponential Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "EMA10|120",
+      "display_name": "Exponential Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "EMA10|240",
+      "display_name": "Exponential Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "EMA10|1W",
+      "display_name": "Exponential Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "EMA10|1M",
+      "display_name": "Exponential Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "EMA20",
+      "display_name": "Exponential Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "EMA20|1",
+      "display_name": "Exponential Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "EMA20|5",
+      "display_name": "Exponential Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "EMA20|15",
+      "display_name": "Exponential Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "EMA20|30",
+      "display_name": "Exponential Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "EMA20|60",
+      "display_name": "Exponential Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "EMA20|120",
+      "display_name": "Exponential Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "EMA20|240",
+      "display_name": "Exponential Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "EMA20|1W",
+      "display_name": "Exponential Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "EMA20|1M",
+      "display_name": "Exponential Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "EMA30",
+      "display_name": "Exponential Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "EMA30|1",
+      "display_name": "Exponential Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "EMA30|5",
+      "display_name": "Exponential Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "EMA30|15",
+      "display_name": "Exponential Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "EMA30|30",
+      "display_name": "Exponential Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "EMA30|60",
+      "display_name": "Exponential Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "EMA30|120",
+      "display_name": "Exponential Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "EMA30|240",
+      "display_name": "Exponential Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "EMA30|1W",
+      "display_name": "Exponential Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "EMA30|1M",
+      "display_name": "Exponential Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "EMA50",
+      "display_name": "Exponential Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "EMA50|1",
+      "display_name": "Exponential Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "EMA50|5",
+      "display_name": "Exponential Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "EMA50|15",
+      "display_name": "Exponential Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "EMA50|30",
+      "display_name": "Exponential Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "EMA50|60",
+      "display_name": "Exponential Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "EMA50|120",
+      "display_name": "Exponential Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "EMA50|240",
+      "display_name": "Exponential Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "EMA50|1W",
+      "display_name": "Exponential Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "EMA50|1M",
+      "display_name": "Exponential Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "EMA100",
+      "display_name": "Exponential Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "EMA100|1",
+      "display_name": "Exponential Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "EMA100|5",
+      "display_name": "Exponential Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "EMA100|15",
+      "display_name": "Exponential Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "EMA100|30",
+      "display_name": "Exponential Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "EMA100|60",
+      "display_name": "Exponential Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "EMA100|120",
+      "display_name": "Exponential Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "EMA100|240",
+      "display_name": "Exponential Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "EMA100|1W",
+      "display_name": "Exponential Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "EMA100|1M",
+      "display_name": "Exponential Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "EMA200",
+      "display_name": "Exponential Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "EMA200|1",
+      "display_name": "Exponential Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "EMA200|5",
+      "display_name": "Exponential Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "EMA200|15",
+      "display_name": "Exponential Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "EMA200|30",
+      "display_name": "Exponential Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "EMA200|60",
+      "display_name": "Exponential Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "EMA200|120",
+      "display_name": "Exponential Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "EMA200|240",
+      "display_name": "Exponential Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "EMA200|1W",
+      "display_name": "Exponential Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "EMA200|1M",
+      "display_name": "Exponential Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "free_cash_flow_yoy_growth_fy",
+      "display_name": "Free Cash Flow (Annual YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "free_cash_flow_margin_fy",
+      "display_name": "Free Cash Flow Margin (FY)",
+      "type": "percent"
+    },
+    {
+      "name": "free_cash_flow_margin_ttm",
+      "display_name": "Free Cash Flow Margin (TTM)",
+      "type": "percent"
+    },
+    {
+      "name": "free_cash_flow_qoq_growth_fq",
+      "display_name": "Free Cash Flow (Quarterly QoQ Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "free_cash_flow_yoy_growth_fq",
+      "display_name": "Free Cash Flow (Quarterly YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "free_cash_flow_yoy_growth_ttm",
+      "display_name": "Free Cash Flow (TTM YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "gap",
+      "display_name": "Gap %",
+      "type": "percent"
+    },
+    {
+      "name": "gap|1",
+      "display_name": "Gap %",
+      "type": "percent"
+    },
+    {
+      "name": "gap|5",
+      "display_name": "Gap %",
+      "type": "percent"
+    },
+    {
+      "name": "gap|15",
+      "display_name": "Gap %",
+      "type": "percent"
+    },
+    {
+      "name": "gap|30",
+      "display_name": "Gap %",
+      "type": "percent"
+    },
+    {
+      "name": "gap|60",
+      "display_name": "Gap %",
+      "type": "percent"
+    },
+    {
+      "name": "gap|120",
+      "display_name": "Gap %",
+      "type": "percent"
+    },
+    {
+      "name": "gap|240",
+      "display_name": "Gap %",
+      "type": "percent"
+    },
+    {
+      "name": "gap|1W",
+      "display_name": "Gap %",
+      "type": "percent"
+    },
+    {
+      "name": "gap|1M",
+      "display_name": "Gap %",
+      "type": "percent"
+    },
+    {
+      "name": "goodwill",
+      "display_name": "Goodwill",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "gross_profit_margin_fy",
+      "display_name": "Gross Margin (FY)",
+      "type": "percent"
+    },
+    {
+      "name": "gross_margin",
+      "display_name": "Gross Margin (TTM)",
+      "type": "percent"
+    },
+    {
+      "name": "gross_profit_yoy_growth_fy",
+      "display_name": "Gross Profit (Annual YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "gross_profit",
+      "display_name": "Gross Profit (FY)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "gross_profit_fq",
+      "display_name": "Gross Profit (MRQ)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "gross_profit_qoq_growth_fq",
+      "display_name": "Gross Profit (Quarterly QoQ Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "gross_profit_yoy_growth_fq",
+      "display_name": "Gross Profit (Quarterly YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "gross_profit_yoy_growth_ttm",
+      "display_name": "Gross Profit (TTM YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "high",
+      "display_name": "High",
+      "type": "price"
+    },
+    {
+      "name": "high|1",
+      "display_name": "High",
+      "type": "price"
+    },
+    {
+      "name": "high|5",
+      "display_name": "High",
+      "type": "price"
+    },
+    {
+      "name": "high|15",
+      "display_name": "High",
+      "type": "price"
+    },
+    {
+      "name": "high|30",
+      "display_name": "High",
+      "type": "price"
+    },
+    {
+      "name": "high|60",
+      "display_name": "High",
+      "type": "price"
+    },
+    {
+      "name": "high|120",
+      "display_name": "High",
+      "type": "price"
+    },
+    {
+      "name": "high|240",
+      "display_name": "High",
+      "type": "price"
+    },
+    {
+      "name": "high|1W",
+      "display_name": "High",
+      "type": "price"
+    },
+    {
+      "name": "high|1M",
+      "display_name": "High",
+      "type": "price"
+    },
+    {
+      "name": "HullMA9",
+      "display_name": "Hull Moving Average (9)",
+      "type": "number"
+    },
+    {
+      "name": "HullMA9|1",
+      "display_name": "Hull Moving Average (9)",
+      "type": "number"
+    },
+    {
+      "name": "HullMA9|5",
+      "display_name": "Hull Moving Average (9)",
+      "type": "number"
+    },
+    {
+      "name": "HullMA9|15",
+      "display_name": "Hull Moving Average (9)",
+      "type": "number"
+    },
+    {
+      "name": "HullMA9|30",
+      "display_name": "Hull Moving Average (9)",
+      "type": "number"
+    },
+    {
+      "name": "HullMA9|60",
+      "display_name": "Hull Moving Average (9)",
+      "type": "number"
+    },
+    {
+      "name": "HullMA9|120",
+      "display_name": "Hull Moving Average (9)",
+      "type": "number"
+    },
+    {
+      "name": "HullMA9|240",
+      "display_name": "Hull Moving Average (9)",
+      "type": "number"
+    },
+    {
+      "name": "HullMA9|1W",
+      "display_name": "Hull Moving Average (9)",
+      "type": "number"
+    },
+    {
+      "name": "HullMA9|1M",
+      "display_name": "Hull Moving Average (9)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.BLine",
+      "display_name": "Ichimoku Base Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.BLine|1",
+      "display_name": "Ichimoku Base Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.BLine|5",
+      "display_name": "Ichimoku Base Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.BLine|15",
+      "display_name": "Ichimoku Base Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.BLine|30",
+      "display_name": "Ichimoku Base Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.BLine|60",
+      "display_name": "Ichimoku Base Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.BLine|120",
+      "display_name": "Ichimoku Base Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.BLine|240",
+      "display_name": "Ichimoku Base Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.BLine|1W",
+      "display_name": "Ichimoku Base Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.BLine|1M",
+      "display_name": "Ichimoku Base Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.CLine",
+      "display_name": "Ichimoku Conversion Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.CLine|1",
+      "display_name": "Ichimoku Conversion Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.CLine|5",
+      "display_name": "Ichimoku Conversion Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.CLine|15",
+      "display_name": "Ichimoku Conversion Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.CLine|30",
+      "display_name": "Ichimoku Conversion Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.CLine|60",
+      "display_name": "Ichimoku Conversion Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.CLine|120",
+      "display_name": "Ichimoku Conversion Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.CLine|240",
+      "display_name": "Ichimoku Conversion Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.CLine|1W",
+      "display_name": "Ichimoku Conversion Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.CLine|1M",
+      "display_name": "Ichimoku Conversion Line (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead1",
+      "display_name": "Ichimoku Leading Span A (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead1|1",
+      "display_name": "Ichimoku Leading Span A (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead1|5",
+      "display_name": "Ichimoku Leading Span A (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead1|15",
+      "display_name": "Ichimoku Leading Span A (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead1|30",
+      "display_name": "Ichimoku Leading Span A (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead1|60",
+      "display_name": "Ichimoku Leading Span A (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead1|120",
+      "display_name": "Ichimoku Leading Span A (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead1|240",
+      "display_name": "Ichimoku Leading Span A (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead1|1W",
+      "display_name": "Ichimoku Leading Span A (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead1|1M",
+      "display_name": "Ichimoku Leading Span A (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead2",
+      "display_name": "Ichimoku Leading Span B (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead2|1",
+      "display_name": "Ichimoku Leading Span B (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead2|5",
+      "display_name": "Ichimoku Leading Span B (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead2|15",
+      "display_name": "Ichimoku Leading Span B (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead2|30",
+      "display_name": "Ichimoku Leading Span B (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead2|60",
+      "display_name": "Ichimoku Leading Span B (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead2|120",
+      "display_name": "Ichimoku Leading Span B (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead2|240",
+      "display_name": "Ichimoku Leading Span B (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead2|1W",
+      "display_name": "Ichimoku Leading Span B (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Ichimoku.Lead2|1M",
+      "display_name": "Ichimoku Leading Span B (9, 26, 52, 26)",
+      "type": "number"
+    },
+    {
+      "name": "industry",
+      "display_name": "Industry",
+      "type": "text"
+    },
+    {
+      "name": "KltChnl.lower",
+      "display_name": "Keltner Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.lower|1",
+      "display_name": "Keltner Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.lower|5",
+      "display_name": "Keltner Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.lower|15",
+      "display_name": "Keltner Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.lower|30",
+      "display_name": "Keltner Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.lower|60",
+      "display_name": "Keltner Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.lower|120",
+      "display_name": "Keltner Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.lower|240",
+      "display_name": "Keltner Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.lower|1W",
+      "display_name": "Keltner Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.lower|1M",
+      "display_name": "Keltner Channels Lower Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.upper",
+      "display_name": "Keltner Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.upper|1",
+      "display_name": "Keltner Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.upper|5",
+      "display_name": "Keltner Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.upper|15",
+      "display_name": "Keltner Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.upper|30",
+      "display_name": "Keltner Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.upper|60",
+      "display_name": "Keltner Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.upper|120",
+      "display_name": "Keltner Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.upper|240",
+      "display_name": "Keltner Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.upper|1W",
+      "display_name": "Keltner Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "KltChnl.upper|1M",
+      "display_name": "Keltner Channels Upper Band (20)",
+      "type": "number"
+    },
+    {
+      "name": "last_annual_revenue",
+      "display_name": "Last Year Revenue (FY)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "low",
+      "display_name": "Low",
+      "type": "price"
+    },
+    {
+      "name": "low|1",
+      "display_name": "Low",
+      "type": "price"
+    },
+    {
+      "name": "low|5",
+      "display_name": "Low",
+      "type": "price"
+    },
+    {
+      "name": "low|15",
+      "display_name": "Low",
+      "type": "price"
+    },
+    {
+      "name": "low|30",
+      "display_name": "Low",
+      "type": "price"
+    },
+    {
+      "name": "low|60",
+      "display_name": "Low",
+      "type": "price"
+    },
+    {
+      "name": "low|120",
+      "display_name": "Low",
+      "type": "price"
+    },
+    {
+      "name": "low|240",
+      "display_name": "Low",
+      "type": "price"
+    },
+    {
+      "name": "low|1W",
+      "display_name": "Low",
+      "type": "price"
+    },
+    {
+      "name": "low|1M",
+      "display_name": "Low",
+      "type": "price"
+    },
+    {
+      "name": "MACD.macd",
+      "display_name": "MACD Level (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.macd|1M",
+      "display_name": "MACD Level (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.macd|5M",
+      "display_name": "MACD Level (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.macd|15M",
+      "display_name": "MACD Level (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.macd|30M",
+      "display_name": "MACD Level (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.macd|60M",
+      "display_name": "MACD Level (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.macd|120M",
+      "display_name": "MACD Level (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.macd|240M",
+      "display_name": "MACD Level (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.macd|1W",
+      "display_name": "MACD Level (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.signal",
+      "display_name": "MACD Signal (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.signal|1M",
+      "display_name": "MACD Signal (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.signal|5M",
+      "display_name": "MACD Signal (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.signal|15M",
+      "display_name": "MACD Signal (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.signal|30M",
+      "display_name": "MACD Signal (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.signal|60M",
+      "display_name": "MACD Signal (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.signal|120M",
+      "display_name": "MACD Signal (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.signal|240M",
+      "display_name": "MACD Signal (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "MACD.signal|1W",
+      "display_name": "MACD Signal (12, 26)",
+      "type": "number"
+    },
+    {
+      "name": "Mom",
+      "display_name": "Momentum (10)",
+      "type": "number"
+    },
+    {
+      "name": "Mom|1M",
+      "display_name": "Momentum (10)",
+      "type": "number"
+    },
+    {
+      "name": "Mom|5M",
+      "display_name": "Momentum (10)",
+      "type": "number"
+    },
+    {
+      "name": "Mom|15M",
+      "display_name": "Momentum (10)",
+      "type": "number"
+    },
+    {
+      "name": "Mom|30M",
+      "display_name": "Momentum (10)",
+      "type": "number"
+    },
+    {
+      "name": "Mom|60M",
+      "display_name": "Momentum (10)",
+      "type": "number"
+    },
+    {
+      "name": "Mom|120M",
+      "display_name": "Momentum (10)",
+      "type": "number"
+    },
+    {
+      "name": "Mom|240M",
+      "display_name": "Momentum (10)",
+      "type": "number"
+    },
+    {
+      "name": "Mom|1W",
+      "display_name": "Momentum (10)",
+      "type": "number"
+    },
+    {
+      "name": "MoneyFlow",
+      "display_name": "Money Flow (14)",
+      "type": "number"
+    },
+    {
+      "name": "MoneyFlow|1M",
+      "display_name": "Money Flow (14)",
+      "type": "number"
+    },
+    {
+      "name": "MoneyFlow|5M",
+      "display_name": "Money Flow (14)",
+      "type": "number"
+    },
+    {
+      "name": "MoneyFlow|15M",
+      "display_name": "Money Flow (14)",
+      "type": "number"
+    },
+    {
+      "name": "MoneyFlow|30M",
+      "display_name": "Money Flow (14)",
+      "type": "number"
+    },
+    {
+      "name": "MoneyFlow|60M",
+      "display_name": "Money Flow (14)",
+      "type": "number"
+    },
+    {
+      "name": "MoneyFlow|120M",
+      "display_name": "Money Flow (14)",
+      "type": "number"
+    },
+    {
+      "name": "MoneyFlow|240M",
+      "display_name": "Money Flow (14)",
+      "type": "number"
+    },
+    {
+      "name": "MoneyFlow|1W",
+      "display_name": "Money Flow (14)",
+      "type": "number"
+    },
+    {
+      "name": "Perf.1M",
+      "display_name": "Monthly Performance",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.MA",
+      "display_name": "Moving Averages Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.MA|1",
+      "display_name": "Moving Averages Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.MA|5",
+      "display_name": "Moving Averages Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.MA|15",
+      "display_name": "Moving Averages Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.MA|30",
+      "display_name": "Moving Averages Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.MA|60",
+      "display_name": "Moving Averages Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.MA|120",
+      "display_name": "Moving Averages Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.MA|240",
+      "display_name": "Moving Averages Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.MA|1W",
+      "display_name": "Moving Averages Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.MA|1M",
+      "display_name": "Moving Averages Rating",
+      "type": "number"
+    },
+    {
+      "name": "ADX-DI",
+      "display_name": "Negative Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX-DI|1",
+      "display_name": "Negative Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX-DI|5",
+      "display_name": "Negative Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX-DI|15",
+      "display_name": "Negative Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX-DI|30",
+      "display_name": "Negative Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX-DI|60",
+      "display_name": "Negative Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX-DI|120",
+      "display_name": "Negative Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX-DI|240",
+      "display_name": "Negative Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX-DI|1W",
+      "display_name": "Negative Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX-DI|1M",
+      "display_name": "Negative Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "net_debt",
+      "display_name": "Net Debt (MRQ)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "net_income_yoy_growth_fy",
+      "display_name": "Net Income (Annual YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "net_income",
+      "display_name": "Net Income (FY)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "net_income_qoq_growth_fq",
+      "display_name": "Net Income (Quarterly QoQ Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "net_income_yoy_growth_fq",
+      "display_name": "Net Income (Quarterly YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "net_income_yoy_growth_ttm",
+      "display_name": "Net Income (TTM YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "net_income_bef_disc_oper_margin_fy",
+      "display_name": "Net Margin (FY)",
+      "type": "percent"
+    },
+    {
+      "name": "after_tax_margin",
+      "display_name": "Net Margin (TTM)",
+      "type": "percent"
+    },
+    {
+      "name": "number_of_shareholders",
+      "display_name": "Number of Shareholders",
+      "type": "number"
+    },
+    {
+      "name": "open",
+      "display_name": "Open",
+      "type": "price"
+    },
+    {
+      "name": "open|1",
+      "display_name": "Open",
+      "type": "price"
+    },
+    {
+      "name": "open|5",
+      "display_name": "Open",
+      "type": "price"
+    },
+    {
+      "name": "open|15",
+      "display_name": "Open",
+      "type": "price"
+    },
+    {
+      "name": "open|30",
+      "display_name": "Open",
+      "type": "price"
+    },
+    {
+      "name": "open|60",
+      "display_name": "Open",
+      "type": "price"
+    },
+    {
+      "name": "open|120",
+      "display_name": "Open",
+      "type": "price"
+    },
+    {
+      "name": "open|240",
+      "display_name": "Open",
+      "type": "price"
+    },
+    {
+      "name": "open|1W",
+      "display_name": "Open",
+      "type": "price"
+    },
+    {
+      "name": "open|1M",
+      "display_name": "Open",
+      "type": "price"
+    },
+    {
+      "name": "oper_income_margin_fy",
+      "display_name": "Operating Margin (FY)",
+      "type": "percent"
+    },
+    {
+      "name": "operating_margin",
+      "display_name": "Operating Margin (TTM)",
+      "type": "percent"
+    },
+    {
+      "name": "Recommend.Other",
+      "display_name": "Oscillators Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.Other|1",
+      "display_name": "Oscillators Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.Other|5",
+      "display_name": "Oscillators Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.Other|15",
+      "display_name": "Oscillators Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.Other|30",
+      "display_name": "Oscillators Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.Other|60",
+      "display_name": "Oscillators Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.Other|120",
+      "display_name": "Oscillators Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.Other|240",
+      "display_name": "Oscillators Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.Other|1W",
+      "display_name": "Oscillators Rating",
+      "type": "number"
+    },
+    {
+      "name": "Recommend.Other|1M",
+      "display_name": "Oscillators Rating",
+      "type": "number"
+    },
+    {
+      "name": "P.SAR",
+      "display_name": "Parabolic SAR",
+      "type": "number"
+    },
+    {
+      "name": "P.SAR|1",
+      "display_name": "Parabolic SAR",
+      "type": "number"
+    },
+    {
+      "name": "P.SAR|5",
+      "display_name": "Parabolic SAR",
+      "type": "number"
+    },
+    {
+      "name": "P.SAR|15",
+      "display_name": "Parabolic SAR",
+      "type": "number"
+    },
+    {
+      "name": "P.SAR|30",
+      "display_name": "Parabolic SAR",
+      "type": "number"
+    },
+    {
+      "name": "P.SAR|60",
+      "display_name": "Parabolic SAR",
+      "type": "number"
+    },
+    {
+      "name": "P.SAR|120",
+      "display_name": "Parabolic SAR",
+      "type": "number"
+    },
+    {
+      "name": "P.SAR|240",
+      "display_name": "Parabolic SAR",
+      "type": "number"
+    },
+    {
+      "name": "P.SAR|1W",
+      "display_name": "Parabolic SAR",
+      "type": "number"
+    },
+    {
+      "name": "P.SAR|1M",
+      "display_name": "Parabolic SAR",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.Middle",
+      "display_name": "Pivot Camarilla P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.Middle|1",
+      "display_name": "Pivot Camarilla P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.Middle|5",
+      "display_name": "Pivot Camarilla P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.Middle|15",
+      "display_name": "Pivot Camarilla P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.Middle|30",
+      "display_name": "Pivot Camarilla P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.Middle|60",
+      "display_name": "Pivot Camarilla P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.Middle|120",
+      "display_name": "Pivot Camarilla P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.Middle|240",
+      "display_name": "Pivot Camarilla P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.Middle|1W",
+      "display_name": "Pivot Camarilla P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.Middle|1M",
+      "display_name": "Pivot Camarilla P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R1",
+      "display_name": "Pivot Camarilla R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R1|1",
+      "display_name": "Pivot Camarilla R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R1|5",
+      "display_name": "Pivot Camarilla R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R1|15",
+      "display_name": "Pivot Camarilla R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R1|30",
+      "display_name": "Pivot Camarilla R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R1|60",
+      "display_name": "Pivot Camarilla R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R1|120",
+      "display_name": "Pivot Camarilla R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R1|240",
+      "display_name": "Pivot Camarilla R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R1|1W",
+      "display_name": "Pivot Camarilla R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R1|1M",
+      "display_name": "Pivot Camarilla R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R2",
+      "display_name": "Pivot Camarilla R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R2|1",
+      "display_name": "Pivot Camarilla R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R2|5",
+      "display_name": "Pivot Camarilla R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R2|15",
+      "display_name": "Pivot Camarilla R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R2|30",
+      "display_name": "Pivot Camarilla R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R2|60",
+      "display_name": "Pivot Camarilla R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R2|120",
+      "display_name": "Pivot Camarilla R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R2|240",
+      "display_name": "Pivot Camarilla R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R2|1W",
+      "display_name": "Pivot Camarilla R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R2|1M",
+      "display_name": "Pivot Camarilla R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R3",
+      "display_name": "Pivot Camarilla R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R3|1",
+      "display_name": "Pivot Camarilla R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R3|5",
+      "display_name": "Pivot Camarilla R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R3|15",
+      "display_name": "Pivot Camarilla R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R3|30",
+      "display_name": "Pivot Camarilla R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R3|60",
+      "display_name": "Pivot Camarilla R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R3|120",
+      "display_name": "Pivot Camarilla R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R3|240",
+      "display_name": "Pivot Camarilla R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R3|1W",
+      "display_name": "Pivot Camarilla R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.R3|1M",
+      "display_name": "Pivot Camarilla R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S1",
+      "display_name": "Pivot Camarilla S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S1|1",
+      "display_name": "Pivot Camarilla S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S1|5",
+      "display_name": "Pivot Camarilla S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S1|15",
+      "display_name": "Pivot Camarilla S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S1|30",
+      "display_name": "Pivot Camarilla S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S1|60",
+      "display_name": "Pivot Camarilla S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S1|120",
+      "display_name": "Pivot Camarilla S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S1|240",
+      "display_name": "Pivot Camarilla S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S1|1W",
+      "display_name": "Pivot Camarilla S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S1|1M",
+      "display_name": "Pivot Camarilla S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S2",
+      "display_name": "Pivot Camarilla S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S2|1",
+      "display_name": "Pivot Camarilla S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S2|5",
+      "display_name": "Pivot Camarilla S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S2|15",
+      "display_name": "Pivot Camarilla S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S2|30",
+      "display_name": "Pivot Camarilla S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S2|60",
+      "display_name": "Pivot Camarilla S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S2|120",
+      "display_name": "Pivot Camarilla S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S2|240",
+      "display_name": "Pivot Camarilla S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S2|1W",
+      "display_name": "Pivot Camarilla S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S2|1M",
+      "display_name": "Pivot Camarilla S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S3",
+      "display_name": "Pivot Camarilla S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S3|1",
+      "display_name": "Pivot Camarilla S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S3|5",
+      "display_name": "Pivot Camarilla S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S3|15",
+      "display_name": "Pivot Camarilla S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S3|30",
+      "display_name": "Pivot Camarilla S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S3|60",
+      "display_name": "Pivot Camarilla S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S3|120",
+      "display_name": "Pivot Camarilla S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S3|240",
+      "display_name": "Pivot Camarilla S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S3|1W",
+      "display_name": "Pivot Camarilla S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Camarilla.S3|1M",
+      "display_name": "Pivot Camarilla S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.Middle",
+      "display_name": "Pivot Classic P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.Middle|1",
+      "display_name": "Pivot Classic P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.Middle|5",
+      "display_name": "Pivot Classic P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.Middle|15",
+      "display_name": "Pivot Classic P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.Middle|30",
+      "display_name": "Pivot Classic P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.Middle|60",
+      "display_name": "Pivot Classic P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.Middle|120",
+      "display_name": "Pivot Classic P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.Middle|240",
+      "display_name": "Pivot Classic P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.Middle|1W",
+      "display_name": "Pivot Classic P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.Middle|1M",
+      "display_name": "Pivot Classic P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R1",
+      "display_name": "Pivot Classic R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R1|1",
+      "display_name": "Pivot Classic R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R1|5",
+      "display_name": "Pivot Classic R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R1|15",
+      "display_name": "Pivot Classic R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R1|30",
+      "display_name": "Pivot Classic R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R1|60",
+      "display_name": "Pivot Classic R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R1|120",
+      "display_name": "Pivot Classic R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R1|240",
+      "display_name": "Pivot Classic R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R1|1W",
+      "display_name": "Pivot Classic R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R1|1M",
+      "display_name": "Pivot Classic R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R2",
+      "display_name": "Pivot Classic R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R2|1",
+      "display_name": "Pivot Classic R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R2|5",
+      "display_name": "Pivot Classic R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R2|15",
+      "display_name": "Pivot Classic R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R2|30",
+      "display_name": "Pivot Classic R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R2|60",
+      "display_name": "Pivot Classic R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R2|120",
+      "display_name": "Pivot Classic R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R2|240",
+      "display_name": "Pivot Classic R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R2|1W",
+      "display_name": "Pivot Classic R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R2|1M",
+      "display_name": "Pivot Classic R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R3",
+      "display_name": "Pivot Classic R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R3|1",
+      "display_name": "Pivot Classic R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R3|5",
+      "display_name": "Pivot Classic R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R3|15",
+      "display_name": "Pivot Classic R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R3|30",
+      "display_name": "Pivot Classic R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R3|60",
+      "display_name": "Pivot Classic R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R3|120",
+      "display_name": "Pivot Classic R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R3|240",
+      "display_name": "Pivot Classic R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R3|1W",
+      "display_name": "Pivot Classic R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.R3|1M",
+      "display_name": "Pivot Classic R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S1",
+      "display_name": "Pivot Classic S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S1|1",
+      "display_name": "Pivot Classic S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S1|5",
+      "display_name": "Pivot Classic S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S1|15",
+      "display_name": "Pivot Classic S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S1|30",
+      "display_name": "Pivot Classic S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S1|60",
+      "display_name": "Pivot Classic S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S1|120",
+      "display_name": "Pivot Classic S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S1|240",
+      "display_name": "Pivot Classic S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S1|1W",
+      "display_name": "Pivot Classic S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S1|1M",
+      "display_name": "Pivot Classic S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S2",
+      "display_name": "Pivot Classic S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S2|1",
+      "display_name": "Pivot Classic S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S2|5",
+      "display_name": "Pivot Classic S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S2|15",
+      "display_name": "Pivot Classic S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S2|30",
+      "display_name": "Pivot Classic S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S2|60",
+      "display_name": "Pivot Classic S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S2|120",
+      "display_name": "Pivot Classic S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S2|240",
+      "display_name": "Pivot Classic S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S2|1W",
+      "display_name": "Pivot Classic S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S2|1M",
+      "display_name": "Pivot Classic S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S3",
+      "display_name": "Pivot Classic S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S3|1",
+      "display_name": "Pivot Classic S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S3|5",
+      "display_name": "Pivot Classic S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S3|15",
+      "display_name": "Pivot Classic S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S3|30",
+      "display_name": "Pivot Classic S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S3|60",
+      "display_name": "Pivot Classic S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S3|120",
+      "display_name": "Pivot Classic S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S3|240",
+      "display_name": "Pivot Classic S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S3|1W",
+      "display_name": "Pivot Classic S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Classic.S3|1M",
+      "display_name": "Pivot Classic S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.Middle",
+      "display_name": "Pivot DM P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.Middle|1",
+      "display_name": "Pivot DM P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.Middle|5",
+      "display_name": "Pivot DM P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.Middle|15",
+      "display_name": "Pivot DM P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.Middle|30",
+      "display_name": "Pivot DM P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.Middle|60",
+      "display_name": "Pivot DM P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.Middle|120",
+      "display_name": "Pivot DM P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.Middle|240",
+      "display_name": "Pivot DM P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.Middle|1W",
+      "display_name": "Pivot DM P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.Middle|1M",
+      "display_name": "Pivot DM P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.R1",
+      "display_name": "Pivot DM R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.R1|1",
+      "display_name": "Pivot DM R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.R1|5",
+      "display_name": "Pivot DM R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.R1|15",
+      "display_name": "Pivot DM R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.R1|30",
+      "display_name": "Pivot DM R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.R1|60",
+      "display_name": "Pivot DM R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.R1|120",
+      "display_name": "Pivot DM R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.R1|240",
+      "display_name": "Pivot DM R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.R1|1W",
+      "display_name": "Pivot DM R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.R1|1M",
+      "display_name": "Pivot DM R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.S1",
+      "display_name": "Pivot DM S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.S1|1",
+      "display_name": "Pivot DM S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.S1|5",
+      "display_name": "Pivot DM S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.S1|15",
+      "display_name": "Pivot DM S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.S1|30",
+      "display_name": "Pivot DM S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.S1|60",
+      "display_name": "Pivot DM S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.S1|120",
+      "display_name": "Pivot DM S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.S1|240",
+      "display_name": "Pivot DM S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.S1|1W",
+      "display_name": "Pivot DM S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Demark.S1|1M",
+      "display_name": "Pivot DM S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.Middle",
+      "display_name": "Pivot Fibonacci P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.Middle|1",
+      "display_name": "Pivot Fibonacci P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.Middle|5",
+      "display_name": "Pivot Fibonacci P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.Middle|15",
+      "display_name": "Pivot Fibonacci P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.Middle|30",
+      "display_name": "Pivot Fibonacci P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.Middle|60",
+      "display_name": "Pivot Fibonacci P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.Middle|120",
+      "display_name": "Pivot Fibonacci P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.Middle|240",
+      "display_name": "Pivot Fibonacci P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.Middle|1W",
+      "display_name": "Pivot Fibonacci P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.Middle|1M",
+      "display_name": "Pivot Fibonacci P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R1",
+      "display_name": "Pivot Fibonacci R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R1|1",
+      "display_name": "Pivot Fibonacci R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R1|5",
+      "display_name": "Pivot Fibonacci R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R1|15",
+      "display_name": "Pivot Fibonacci R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R1|30",
+      "display_name": "Pivot Fibonacci R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R1|60",
+      "display_name": "Pivot Fibonacci R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R1|120",
+      "display_name": "Pivot Fibonacci R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R1|240",
+      "display_name": "Pivot Fibonacci R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R1|1W",
+      "display_name": "Pivot Fibonacci R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R1|1M",
+      "display_name": "Pivot Fibonacci R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R2",
+      "display_name": "Pivot Fibonacci R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R2|1",
+      "display_name": "Pivot Fibonacci R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R2|5",
+      "display_name": "Pivot Fibonacci R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R2|15",
+      "display_name": "Pivot Fibonacci R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R2|30",
+      "display_name": "Pivot Fibonacci R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R2|60",
+      "display_name": "Pivot Fibonacci R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R2|120",
+      "display_name": "Pivot Fibonacci R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R2|240",
+      "display_name": "Pivot Fibonacci R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R2|1W",
+      "display_name": "Pivot Fibonacci R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R2|1M",
+      "display_name": "Pivot Fibonacci R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R3",
+      "display_name": "Pivot Fibonacci R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R3|1",
+      "display_name": "Pivot Fibonacci R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R3|5",
+      "display_name": "Pivot Fibonacci R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R3|15",
+      "display_name": "Pivot Fibonacci R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R3|30",
+      "display_name": "Pivot Fibonacci R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R3|60",
+      "display_name": "Pivot Fibonacci R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R3|120",
+      "display_name": "Pivot Fibonacci R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R3|240",
+      "display_name": "Pivot Fibonacci R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R3|1W",
+      "display_name": "Pivot Fibonacci R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.R3|1M",
+      "display_name": "Pivot Fibonacci R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S1",
+      "display_name": "Pivot Fibonacci S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S1|1",
+      "display_name": "Pivot Fibonacci S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S1|5",
+      "display_name": "Pivot Fibonacci S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S1|15",
+      "display_name": "Pivot Fibonacci S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S1|30",
+      "display_name": "Pivot Fibonacci S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S1|60",
+      "display_name": "Pivot Fibonacci S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S1|120",
+      "display_name": "Pivot Fibonacci S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S1|240",
+      "display_name": "Pivot Fibonacci S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S1|1W",
+      "display_name": "Pivot Fibonacci S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S1|1M",
+      "display_name": "Pivot Fibonacci S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S2",
+      "display_name": "Pivot Fibonacci S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S2|1",
+      "display_name": "Pivot Fibonacci S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S2|5",
+      "display_name": "Pivot Fibonacci S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S2|15",
+      "display_name": "Pivot Fibonacci S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S2|30",
+      "display_name": "Pivot Fibonacci S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S2|60",
+      "display_name": "Pivot Fibonacci S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S2|120",
+      "display_name": "Pivot Fibonacci S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S2|240",
+      "display_name": "Pivot Fibonacci S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S2|1W",
+      "display_name": "Pivot Fibonacci S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S2|1M",
+      "display_name": "Pivot Fibonacci S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S3",
+      "display_name": "Pivot Fibonacci S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S3|1",
+      "display_name": "Pivot Fibonacci S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S3|5",
+      "display_name": "Pivot Fibonacci S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S3|15",
+      "display_name": "Pivot Fibonacci S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S3|30",
+      "display_name": "Pivot Fibonacci S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S3|60",
+      "display_name": "Pivot Fibonacci S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S3|120",
+      "display_name": "Pivot Fibonacci S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S3|240",
+      "display_name": "Pivot Fibonacci S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S3|1W",
+      "display_name": "Pivot Fibonacci S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Fibonacci.S3|1M",
+      "display_name": "Pivot Fibonacci S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.Middle",
+      "display_name": "Pivot Woodie P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.Middle|1",
+      "display_name": "Pivot Woodie P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.Middle|5",
+      "display_name": "Pivot Woodie P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.Middle|15",
+      "display_name": "Pivot Woodie P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.Middle|30",
+      "display_name": "Pivot Woodie P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.Middle|60",
+      "display_name": "Pivot Woodie P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.Middle|120",
+      "display_name": "Pivot Woodie P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.Middle|240",
+      "display_name": "Pivot Woodie P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.Middle|1W",
+      "display_name": "Pivot Woodie P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.Middle|1M",
+      "display_name": "Pivot Woodie P",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R1",
+      "display_name": "Pivot Woodie R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R1|1",
+      "display_name": "Pivot Woodie R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R1|5",
+      "display_name": "Pivot Woodie R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R1|15",
+      "display_name": "Pivot Woodie R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R1|30",
+      "display_name": "Pivot Woodie R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R1|60",
+      "display_name": "Pivot Woodie R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R1|120",
+      "display_name": "Pivot Woodie R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R1|240",
+      "display_name": "Pivot Woodie R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R1|1W",
+      "display_name": "Pivot Woodie R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R1|1M",
+      "display_name": "Pivot Woodie R1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R2",
+      "display_name": "Pivot Woodie R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R2|1",
+      "display_name": "Pivot Woodie R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R2|5",
+      "display_name": "Pivot Woodie R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R2|15",
+      "display_name": "Pivot Woodie R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R2|30",
+      "display_name": "Pivot Woodie R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R2|60",
+      "display_name": "Pivot Woodie R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R2|120",
+      "display_name": "Pivot Woodie R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R2|240",
+      "display_name": "Pivot Woodie R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R2|1W",
+      "display_name": "Pivot Woodie R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R2|1M",
+      "display_name": "Pivot Woodie R2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R3",
+      "display_name": "Pivot Woodie R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R3|1",
+      "display_name": "Pivot Woodie R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R3|5",
+      "display_name": "Pivot Woodie R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R3|15",
+      "display_name": "Pivot Woodie R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R3|30",
+      "display_name": "Pivot Woodie R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R3|60",
+      "display_name": "Pivot Woodie R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R3|120",
+      "display_name": "Pivot Woodie R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R3|240",
+      "display_name": "Pivot Woodie R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R3|1W",
+      "display_name": "Pivot Woodie R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.R3|1M",
+      "display_name": "Pivot Woodie R3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S1",
+      "display_name": "Pivot Woodie S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S1|1",
+      "display_name": "Pivot Woodie S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S1|5",
+      "display_name": "Pivot Woodie S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S1|15",
+      "display_name": "Pivot Woodie S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S1|30",
+      "display_name": "Pivot Woodie S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S1|60",
+      "display_name": "Pivot Woodie S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S1|120",
+      "display_name": "Pivot Woodie S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S1|240",
+      "display_name": "Pivot Woodie S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S1|1W",
+      "display_name": "Pivot Woodie S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S1|1M",
+      "display_name": "Pivot Woodie S1",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S2",
+      "display_name": "Pivot Woodie S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S2|1",
+      "display_name": "Pivot Woodie S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S2|5",
+      "display_name": "Pivot Woodie S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S2|15",
+      "display_name": "Pivot Woodie S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S2|30",
+      "display_name": "Pivot Woodie S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S2|60",
+      "display_name": "Pivot Woodie S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S2|120",
+      "display_name": "Pivot Woodie S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S2|240",
+      "display_name": "Pivot Woodie S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S2|1W",
+      "display_name": "Pivot Woodie S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S2|1M",
+      "display_name": "Pivot Woodie S2",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S3",
+      "display_name": "Pivot Woodie S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S3|1",
+      "display_name": "Pivot Woodie S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S3|5",
+      "display_name": "Pivot Woodie S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S3|15",
+      "display_name": "Pivot Woodie S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S3|30",
+      "display_name": "Pivot Woodie S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S3|60",
+      "display_name": "Pivot Woodie S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S3|120",
+      "display_name": "Pivot Woodie S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S3|240",
+      "display_name": "Pivot Woodie S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S3|1W",
+      "display_name": "Pivot Woodie S3",
+      "type": "number"
+    },
+    {
+      "name": "Pivot.M.Woodie.S3|1M",
+      "display_name": "Pivot Woodie S3",
+      "type": "number"
+    },
+    {
+      "name": "ADX+DI",
+      "display_name": "Positive Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX+DI|1",
+      "display_name": "Positive Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX+DI|5",
+      "display_name": "Positive Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX+DI|15",
+      "display_name": "Positive Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX+DI|30",
+      "display_name": "Positive Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX+DI|60",
+      "display_name": "Positive Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX+DI|120",
+      "display_name": "Positive Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX+DI|240",
+      "display_name": "Positive Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX+DI|1W",
+      "display_name": "Positive Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "ADX+DI|1M",
+      "display_name": "Positive Directional Indicator (14)",
+      "type": "number"
+    },
+    {
+      "name": "postmarket_change",
+      "display_name": "Post-market Change %",
+      "type": "percent"
+    },
+    {
+      "name": "postmarket_change_abs",
+      "display_name": "Post-market Change",
+      "type": "price"
+    },
+    {
+      "name": "postmarket_close",
+      "display_name": "Post-market Close",
+      "type": "price"
+    },
+    {
+      "name": "postmarket_high",
+      "display_name": "Post-market High",
+      "type": "price"
+    },
+    {
+      "name": "postmarket_low",
+      "display_name": "Post-market Low",
+      "type": "price"
+    },
+    {
+      "name": "postmarket_open",
+      "display_name": "Post-market Open",
+      "type": "price"
+    },
+    {
+      "name": "postmarket_volume",
+      "display_name": "Post-market Volume",
+      "type": "number"
+    },
+    {
+      "name": "premarket_change",
+      "display_name": "Pre-market Change %",
+      "type": "percent"
+    },
+    {
+      "name": "premarket_change_abs",
+      "display_name": "Pre-market Change",
+      "type": "price"
+    },
+    {
+      "name": "premarket_change_from_open",
+      "display_name": "Pre-market Change from Open %",
+      "type": "percent"
+    },
+    {
+      "name": "premarket_change_from_open_abs",
+      "display_name": "Pre-market Change from Open",
+      "type": "number"
+    },
+    {
+      "name": "premarket_close",
+      "display_name": "Pre-market Close",
+      "type": "price"
+    },
+    {
+      "name": "premarket_gap",
+      "display_name": "Pre-market Gap %",
+      "type": "percent"
+    },
+    {
+      "name": "premarket_high",
+      "display_name": "Pre-market High",
+      "type": "price"
+    },
+    {
+      "name": "premarket_low",
+      "display_name": "Pre-market Low",
+      "type": "price"
+    },
+    {
+      "name": "premarket_open",
+      "display_name": "Pre-market Open",
+      "type": "price"
+    },
+    {
+      "name": "premarket_volume",
+      "display_name": "Pre-market Volume",
+      "type": "number"
+    },
+    {
+      "name": "pre_tax_margin",
+      "display_name": "Pretax Margin (TTM)",
+      "type": "percent"
+    },
+    {
+      "name": "price_book_ratio",
+      "display_name": "Price to Book (FY)",
+      "type": "number"
+    },
+    {
+      "name": "price_book_fq",
+      "display_name": "Price to Book (MRQ)",
+      "type": "number"
+    },
+    {
+      "name": "price_free_cash_flow_ttm",
+      "display_name": "Price to Free Cash Flow (TTM)",
+      "type": "number"
+    },
+    {
+      "name": "price_revenue_ttm",
+      "display_name": "Price to Revenue Ratio (TTM)",
+      "type": "number"
+    },
+    {
+      "name": "price_sales_ratio",
+      "display_name": "Price to Sales (FY)",
+      "type": "number"
+    },
+    {
+      "name": "quick_ratio",
+      "display_name": "Quick Ratio (MRQ)",
+      "type": "number"
+    },
+    {
+      "name": "ROC",
+      "display_name": "Rate Of Change (9)",
+      "type": "number"
+    },
+    {
+      "name": "ROC|1",
+      "display_name": "Rate Of Change (9)",
+      "type": "number"
+    },
+    {
+      "name": "ROC|5",
+      "display_name": "Rate Of Change (9)",
+      "type": "number"
+    },
+    {
+      "name": "ROC|15",
+      "display_name": "Rate Of Change (9)",
+      "type": "number"
+    },
+    {
+      "name": "ROC|30",
+      "display_name": "Rate Of Change (9)",
+      "type": "number"
+    },
+    {
+      "name": "ROC|60",
+      "display_name": "Rate Of Change (9)",
+      "type": "number"
+    },
+    {
+      "name": "ROC|120",
+      "display_name": "Rate Of Change (9)",
+      "type": "number"
+    },
+    {
+      "name": "ROC|240",
+      "display_name": "Rate Of Change (9)",
+      "type": "number"
+    },
+    {
+      "name": "ROC|1W",
+      "display_name": "Rate Of Change (9)",
+      "type": "number"
+    },
+    {
+      "name": "ROC|1M",
+      "display_name": "Rate Of Change (9)",
+      "type": "number"
+    },
+    {
+      "name": "earnings_release_date",
+      "display_name": "Recent Earnings Date",
+      "type": "time"
+    },
+    {
+      "name": "RSI7",
+      "display_name": "Relative Strength Index (7)",
+      "type": "number"
+    },
+    {
+      "name": "RSI7|1",
+      "display_name": "Relative Strength Index (7)",
+      "type": "number"
+    },
+    {
+      "name": "RSI7|5",
+      "display_name": "Relative Strength Index (7)",
+      "type": "number"
+    },
+    {
+      "name": "RSI7|15",
+      "display_name": "Relative Strength Index (7)",
+      "type": "number"
+    },
+    {
+      "name": "RSI7|30",
+      "display_name": "Relative Strength Index (7)",
+      "type": "number"
+    },
+    {
+      "name": "RSI7|60",
+      "display_name": "Relative Strength Index (7)",
+      "type": "number"
+    },
+    {
+      "name": "RSI7|120",
+      "display_name": "Relative Strength Index (7)",
+      "type": "number"
+    },
+    {
+      "name": "RSI7|240",
+      "display_name": "Relative Strength Index (7)",
+      "type": "number"
+    },
+    {
+      "name": "RSI7|1W",
+      "display_name": "Relative Strength Index (7)",
+      "type": "number"
+    },
+    {
+      "name": "RSI7|1M",
+      "display_name": "Relative Strength Index (7)",
+      "type": "number"
+    },
+    {
+      "name": "RSI",
+      "display_name": "Relative Strength Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "RSI|1",
+      "display_name": "Relative Strength Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "RSI|5",
+      "display_name": "Relative Strength Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "RSI|15",
+      "display_name": "Relative Strength Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "RSI|30",
+      "display_name": "Relative Strength Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "RSI|60",
+      "display_name": "Relative Strength Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "RSI|120",
+      "display_name": "Relative Strength Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "RSI|240",
+      "display_name": "Relative Strength Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "RSI|1W",
+      "display_name": "Relative Strength Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "RSI|1M",
+      "display_name": "Relative Strength Index (14)",
+      "type": "number"
+    },
+    {
+      "name": "relative_volume_10d_calc",
+      "display_name": "Relative Volume",
+      "type": "number"
+    },
+    {
+      "name": "relative_volume_10d_calc|1",
+      "display_name": "Relative Volume",
+      "type": "number"
+    },
+    {
+      "name": "relative_volume_10d_calc|5",
+      "display_name": "Relative Volume",
+      "type": "number"
+    },
+    {
+      "name": "relative_volume_10d_calc|15",
+      "display_name": "Relative Volume",
+      "type": "number"
+    },
+    {
+      "name": "relative_volume_10d_calc|30",
+      "display_name": "Relative Volume",
+      "type": "number"
+    },
+    {
+      "name": "relative_volume_10d_calc|60",
+      "display_name": "Relative Volume",
+      "type": "number"
+    },
+    {
+      "name": "relative_volume_10d_calc|120",
+      "display_name": "Relative Volume",
+      "type": "number"
+    },
+    {
+      "name": "relative_volume_10d_calc|240",
+      "display_name": "Relative Volume",
+      "type": "number"
+    },
+    {
+      "name": "relative_volume_10d_calc|1W",
+      "display_name": "Relative Volume",
+      "type": "number"
+    },
+    {
+      "name": "relative_volume_10d_calc|1M",
+      "display_name": "Relative Volume",
+      "type": "number"
+    },
+    {
+      "name": "research_and_dev_ratio_fy",
+      "display_name": "Research & development Ratio (FY)",
+      "type": "percent"
+    },
+    {
+      "name": "research_and_dev_ratio_ttm",
+      "display_name": "Research & development Ratio (TTM)",
+      "type": "percent"
+    },
+    {
+      "name": "return_on_assets",
+      "display_name": "Return on Assets (TTM)",
+      "type": "percent"
+    },
+    {
+      "name": "return_on_equity",
+      "display_name": "Return on Equity (TTM)",
+      "type": "percent"
+    },
+    {
+      "name": "return_on_invested_capital",
+      "display_name": "Return on Invested Capital (TTM)",
+      "type": "percent"
+    },
+    {
+      "name": "total_revenue_yoy_growth_fy",
+      "display_name": "Revenue (Annual YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "revenue_per_employee",
+      "display_name": "Revenue per Employee (FY)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "total_revenue_qoq_growth_fq",
+      "display_name": "Revenue (Quarterly QoQ Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "total_revenue_yoy_growth_fq",
+      "display_name": "Revenue (Quarterly YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "total_revenue_yoy_growth_ttm",
+      "display_name": "Revenue (TTM YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "sell_gen_admin_exp_other_ratio_fy",
+      "display_name": "Selling General & Admin expenses Ratio (FY)",
+      "type": "percent"
+    },
+    {
+      "name": "sell_gen_admin_exp_other_ratio_ttm",
+      "display_name": "Selling General & Admin expenses Ratio (TTM)",
+      "type": "percent"
+    },
+    {
+      "name": "float_shares_outstanding",
+      "display_name": "Shares Float",
+      "type": "number"
+    },
+    {
+      "name": "SMA5",
+      "display_name": "Simple Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "SMA5|1",
+      "display_name": "Simple Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "SMA5|5",
+      "display_name": "Simple Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "SMA5|15",
+      "display_name": "Simple Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "SMA5|30",
+      "display_name": "Simple Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "SMA5|60",
+      "display_name": "Simple Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "SMA5|120",
+      "display_name": "Simple Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "SMA5|240",
+      "display_name": "Simple Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "SMA5|1W",
+      "display_name": "Simple Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "SMA5|1M",
+      "display_name": "Simple Moving Average (5)",
+      "type": "number"
+    },
+    {
+      "name": "SMA10",
+      "display_name": "Simple Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "SMA10|1",
+      "display_name": "Simple Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "SMA10|5",
+      "display_name": "Simple Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "SMA10|15",
+      "display_name": "Simple Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "SMA10|30",
+      "display_name": "Simple Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "SMA10|60",
+      "display_name": "Simple Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "SMA10|120",
+      "display_name": "Simple Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "SMA10|240",
+      "display_name": "Simple Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "SMA10|1W",
+      "display_name": "Simple Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "SMA10|1M",
+      "display_name": "Simple Moving Average (10)",
+      "type": "number"
+    },
+    {
+      "name": "SMA20",
+      "display_name": "Simple Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "SMA20|1",
+      "display_name": "Simple Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "SMA20|5",
+      "display_name": "Simple Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "SMA20|15",
+      "display_name": "Simple Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "SMA20|30",
+      "display_name": "Simple Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "SMA20|60",
+      "display_name": "Simple Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "SMA20|120",
+      "display_name": "Simple Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "SMA20|240",
+      "display_name": "Simple Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "SMA20|1W",
+      "display_name": "Simple Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "SMA20|1M",
+      "display_name": "Simple Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "SMA30",
+      "display_name": "Simple Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "SMA30|1",
+      "display_name": "Simple Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "SMA30|5",
+      "display_name": "Simple Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "SMA30|15",
+      "display_name": "Simple Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "SMA30|30",
+      "display_name": "Simple Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "SMA30|60",
+      "display_name": "Simple Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "SMA30|120",
+      "display_name": "Simple Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "SMA30|240",
+      "display_name": "Simple Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "SMA30|1W",
+      "display_name": "Simple Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "SMA30|1M",
+      "display_name": "Simple Moving Average (30)",
+      "type": "number"
+    },
+    {
+      "name": "SMA50",
+      "display_name": "Simple Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "SMA50|1",
+      "display_name": "Simple Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "SMA50|5",
+      "display_name": "Simple Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "SMA50|15",
+      "display_name": "Simple Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "SMA50|30",
+      "display_name": "Simple Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "SMA50|60",
+      "display_name": "Simple Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "SMA50|120",
+      "display_name": "Simple Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "SMA50|240",
+      "display_name": "Simple Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "SMA50|1W",
+      "display_name": "Simple Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "SMA50|1M",
+      "display_name": "Simple Moving Average (50)",
+      "type": "number"
+    },
+    {
+      "name": "SMA100",
+      "display_name": "Simple Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "SMA100|1",
+      "display_name": "Simple Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "SMA100|5",
+      "display_name": "Simple Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "SMA100|15",
+      "display_name": "Simple Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "SMA100|30",
+      "display_name": "Simple Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "SMA100|60",
+      "display_name": "Simple Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "SMA100|120",
+      "display_name": "Simple Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "SMA100|240",
+      "display_name": "Simple Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "SMA100|1W",
+      "display_name": "Simple Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "SMA100|1M",
+      "display_name": "Simple Moving Average (100)",
+      "type": "number"
+    },
+    {
+      "name": "SMA200",
+      "display_name": "Simple Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "SMA200|1",
+      "display_name": "Simple Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "SMA200|5",
+      "display_name": "Simple Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "SMA200|15",
+      "display_name": "Simple Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "SMA200|30",
+      "display_name": "Simple Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "SMA200|60",
+      "display_name": "Simple Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "SMA200|120",
+      "display_name": "Simple Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "SMA200|240",
+      "display_name": "Simple Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "SMA200|1W",
+      "display_name": "Simple Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "SMA200|1M",
+      "display_name": "Simple Moving Average (200)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.D",
+      "display_name": "Stochastic %D (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.D|1",
+      "display_name": "Stochastic %D (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.D|5",
+      "display_name": "Stochastic %D (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.D|15",
+      "display_name": "Stochastic %D (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.D|30",
+      "display_name": "Stochastic %D (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.D|60",
+      "display_name": "Stochastic %D (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.D|120",
+      "display_name": "Stochastic %D (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.D|240",
+      "display_name": "Stochastic %D (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.D|1W",
+      "display_name": "Stochastic %D (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.D|1M",
+      "display_name": "Stochastic %D (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.K",
+      "display_name": "Stochastic %K (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.K|1",
+      "display_name": "Stochastic %K (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.K|5",
+      "display_name": "Stochastic %K (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.K|15",
+      "display_name": "Stochastic %K (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.K|30",
+      "display_name": "Stochastic %K (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.K|60",
+      "display_name": "Stochastic %K (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.K|120",
+      "display_name": "Stochastic %K (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.K|240",
+      "display_name": "Stochastic %K (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.K|1W",
+      "display_name": "Stochastic %K (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.K|1M",
+      "display_name": "Stochastic %K (14, 3, 3)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.K",
+      "display_name": "Stochastic RSI Fast (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.K|1",
+      "display_name": "Stochastic RSI Fast (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.K|5",
+      "display_name": "Stochastic RSI Fast (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.K|15",
+      "display_name": "Stochastic RSI Fast (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.K|30",
+      "display_name": "Stochastic RSI Fast (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.K|60",
+      "display_name": "Stochastic RSI Fast (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.K|120",
+      "display_name": "Stochastic RSI Fast (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.K|240",
+      "display_name": "Stochastic RSI Fast (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.K|1W",
+      "display_name": "Stochastic RSI Fast (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.K|1M",
+      "display_name": "Stochastic RSI Fast (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.D",
+      "display_name": "Stochastic RSI Slow (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.D|1",
+      "display_name": "Stochastic RSI Slow (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.D|5",
+      "display_name": "Stochastic RSI Slow (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.D|15",
+      "display_name": "Stochastic RSI Slow (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.D|30",
+      "display_name": "Stochastic RSI Slow (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.D|60",
+      "display_name": "Stochastic RSI Slow (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.D|120",
+      "display_name": "Stochastic RSI Slow (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.D|240",
+      "display_name": "Stochastic RSI Slow (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.D|1W",
+      "display_name": "Stochastic RSI Slow (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "Stoch.RSI.D|1M",
+      "display_name": "Stochastic RSI Slow (3, 3, 14, 14)",
+      "type": "number"
+    },
+    {
+      "name": "submarket",
+      "display_name": "Submarket",
+      "type": "text"
+    },
+    {
+      "name": "total_assets_yoy_growth_fy",
+      "display_name": "Total Assets (Annual YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "total_assets",
+      "display_name": "Total Assets (MRQ)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "total_assets_qoq_growth_fq",
+      "display_name": "Total Assets (Quarterly QoQ Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "total_assets_yoy_growth_fq",
+      "display_name": "Total Assets (Quarterly YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "total_current_assets",
+      "display_name": "Total Current Assets (MRQ)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "total_debt_yoy_growth_fy",
+      "display_name": "Total Debt (Annual YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "total_debt",
+      "display_name": "Total Debt (MRQ)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "total_debt_qoq_growth_fq",
+      "display_name": "Total Debt (Quarterly QoQ Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "total_debt_yoy_growth_fq",
+      "display_name": "Total Debt (Quarterly YoY Growth)",
+      "type": "percent"
+    },
+    {
+      "name": "total_liabilities_fy",
+      "display_name": "Total Liabilities (FY)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "total_liabilities_fq",
+      "display_name": "Total Liabilities (MRQ)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "total_revenue",
+      "display_name": "Total Revenue (FY)",
+      "type": "fundamental_price"
+    },
+    {
+      "name": "total_shares_outstanding_fundamental",
+      "display_name": "Total Shares Outstanding",
+      "type": "number"
+    },
+    {
+      "name": "UO",
+      "display_name": "Ultimate Oscillator (7, 14, 28)",
+      "type": "number"
+    },
+    {
+      "name": "UO|1",
+      "display_name": "Ultimate Oscillator (7, 14, 28)",
+      "type": "number"
+    },
+    {
+      "name": "UO|5",
+      "display_name": "Ultimate Oscillator (7, 14, 28)",
+      "type": "number"
+    },
+    {
+      "name": "UO|15",
+      "display_name": "Ultimate Oscillator (7, 14, 28)",
+      "type": "number"
+    },
+    {
+      "name": "UO|30",
+      "display_name": "Ultimate Oscillator (7, 14, 28)",
+      "type": "number"
+    },
+    {
+      "name": "UO|60",
+      "display_name": "Ultimate Oscillator (7, 14, 28)",
+      "type": "number"
+    },
+    {
+      "name": "UO|120",
+      "display_name": "Ultimate Oscillator (7, 14, 28)",
+      "type": "number"
+    },
+    {
+      "name": "UO|240",
+      "display_name": "Ultimate Oscillator (7, 14, 28)",
+      "type": "number"
+    },
+    {
+      "name": "UO|1W",
+      "display_name": "Ultimate Oscillator (7, 14, 28)",
+      "type": "number"
+    },
+    {
+      "name": "UO|1M",
+      "display_name": "Ultimate Oscillator (7, 14, 28)",
+      "type": "number"
+    },
+    {
+      "name": "earnings_release_next_date",
+      "display_name": "Upcoming Earnings Date",
+      "type": "time"
+    },
+    {
+      "name": "Volatility.D",
+      "display_name": "Volatility",
+      "type": "number"
+    },
+    {
+      "name": "Volatility.M",
+      "display_name": "Volatility Month",
+      "type": "number"
+    },
+    {
+      "name": "Volatility.W",
+      "display_name": "Volatility Week",
+      "type": "number"
+    },
+    {
+      "name": "VWAP",
+      "display_name": "Volume Weighted Average Price",
+      "type": "number"
+    },
+    {
+      "name": "VWAP|1",
+      "display_name": "Volume Weighted Average Price",
+      "type": "number"
+    },
+    {
+      "name": "VWAP|5",
+      "display_name": "Volume Weighted Average Price",
+      "type": "number"
+    },
+    {
+      "name": "VWAP|15",
+      "display_name": "Volume Weighted Average Price",
+      "type": "number"
+    },
+    {
+      "name": "VWAP|30",
+      "display_name": "Volume Weighted Average Price",
+      "type": "number"
+    },
+    {
+      "name": "VWAP|60",
+      "display_name": "Volume Weighted Average Price",
+      "type": "number"
+    },
+    {
+      "name": "VWAP|120",
+      "display_name": "Volume Weighted Average Price",
+      "type": "number"
+    },
+    {
+      "name": "VWAP|240",
+      "display_name": "Volume Weighted Average Price",
+      "type": "number"
+    },
+    {
+      "name": "VWAP|1W",
+      "display_name": "Volume Weighted Average Price",
+      "type": "number"
+    },
+    {
+      "name": "VWAP|1M",
+      "display_name": "Volume Weighted Average Price",
+      "type": "number"
+    },
+    {
+      "name": "VWMA",
+      "display_name": "Volume Weighted Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "VWMA|1",
+      "display_name": "Volume Weighted Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "VWMA|5",
+      "display_name": "Volume Weighted Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "VWMA|15",
+      "display_name": "Volume Weighted Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "VWMA|30",
+      "display_name": "Volume Weighted Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "VWMA|60",
+      "display_name": "Volume Weighted Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "VWMA|120",
+      "display_name": "Volume Weighted Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "VWMA|240",
+      "display_name": "Volume Weighted Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "VWMA|1W",
+      "display_name": "Volume Weighted Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "VWMA|1M",
+      "display_name": "Volume Weighted Moving Average (20)",
+      "type": "number"
+    },
+    {
+      "name": "Perf.W",
+      "display_name": "Weekly Performance",
+      "type": "number"
+    },
+    {
+      "name": "W.R",
+      "display_name": "Williams Percent Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "W.R|1W",
+      "display_name": "Williams Percent Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "W.R|5W",
+      "display_name": "Williams Percent Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "W.R|15W",
+      "display_name": "Williams Percent Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "W.R|30W",
+      "display_name": "Williams Percent Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "W.R|60W",
+      "display_name": "Williams Percent Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "W.R|120W",
+      "display_name": "Williams Percent Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "W.R|240W",
+      "display_name": "Williams Percent Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "W.R|1M",
+      "display_name": "Williams Percent Range (14)",
+      "type": "number"
+    },
+    {
+      "name": "Perf.Y",
+      "display_name": "Yearly Performance",
+      "type": "number"
+    },
+    {
+      "name": "Perf.YTD",
+      "display_name": "YTD Performance",
+      "type": "number"
+    },
+    {
+      "name": "currency",
+      "display_name": "Quote currency",
+      "type": "text"
+    },
+    {
+      "name": "total_shares_outstanding",
+      "display_name": "Available Coins",
+      "type": "number"
+    },
+    {
+      "name": "market_cap_calc",
+      "display_name": "Market Capitalization",
+      "type": "number"
+    }
+  ]
+}
