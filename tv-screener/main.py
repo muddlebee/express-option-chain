@@ -13,14 +13,42 @@ CONFIG = {
     'min_volume': 5,            # ₹5Cr
     'max_debt_equity': 1.5,
     'num_stocks': 15,
-    'total_capital': 1000000    # ₹10Lakh
+    'total_capital': 1000000,    # ₹10Lakh
+    'market': 'india',          # Market: 'india' for NSE/BSE, 'america' for US, or None for default
+    'exchange': None,            # Optional: Filter by specific exchange ('NSE', 'BSE') after fetching
+    'country': None              # Optional: Filter by country after fetching
 }
 
 def fetch_stocks():
     """Fetch stocks from TradingView with basic filters."""
-    query = (Query()
+    # Build where conditions
+    where_conditions = [
+        col('market_cap_basic').between(
+            CONFIG['market_cap_min'] * 1e7,
+            CONFIG['market_cap_max'] * 1e7
+        ),
+        col('volume') >= CONFIG['min_volume'] * 1e7,
+        col('debt_to_equity') <= CONFIG['max_debt_equity']
+    ]
+    
+    # Build query
+    query = Query()
+    
+    # Set market (e.g., 'india' for NSE/BSE stocks)
+    if CONFIG.get('market'):
+        query = query.set_markets(CONFIG['market'])
+    
+    # Add exchange filter if specified (before fetching)
+    if CONFIG.get('exchange'):
+        where_conditions.append(col('exchange') == CONFIG['exchange'])
+    
+    # Add country filter if specified (before fetching)
+    if CONFIG.get('country'):
+        where_conditions.append(col('country') == CONFIG['country'])
+    
+    query = (query
             .select(
-                'name', 'close', 'market_cap_basic',
+                'name', 'close', 'market_cap_basic', 'exchange', 'country',
                 'total_revenue_yoy_growth_ttm',  # Revenue growth (TTM YoY)
                 'earnings_per_share_diluted_yoy_growth_ttm',  # EPS growth (TTM YoY)
                 'return_on_equity',  # ROE
@@ -28,14 +56,7 @@ def fetch_stocks():
                 'debt_to_equity', 'current_ratio',
                 'RSI', 'volume', 'beta_1_year'  # Beta (1 year)
             )
-            .where(
-                col('market_cap_basic').between(
-                    CONFIG['market_cap_min'] * 1e7,
-                    CONFIG['market_cap_max'] * 1e7
-                ),
-                col('volume') >= CONFIG['min_volume'] * 1e7,
-                col('debt_to_equity') <= CONFIG['max_debt_equity']
-            )
+            .where(*where_conditions)
             .limit(200)
             .get_scanner_data())
     
