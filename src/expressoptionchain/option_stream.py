@@ -85,6 +85,10 @@ class OptionChainTicker:
         - Without: 100 ticks = 100 network round-trips = ~60ms
         - With: 100 ticks = 1 network round-trip = ~10ms
         - 6x faster!
+        
+        Note: Redis hash fields cannot have individual TTLs. We set TTL on the
+        entire hash key 'ticks' and refresh it on each update. This ensures
+        the hash expires only if no ticks are received for 10 minutes.
         """
         start_time = time.time()
         
@@ -101,10 +105,11 @@ class OptionChainTicker:
             # Queue commands (not executed yet)
             token = tick['instrument_token']
             pipe.hset('ticks', token, json.dumps(tick))
-            
-            # Optional: Add TTL to prevent stale data (auto-delete after 10 min)
-            # This prevents Redis memory from growing indefinitely
-            pipe.expire(f'ticks:{token}', 600)
+        
+        # Set TTL on the hash key itself (not individual fields)
+        # Refresh TTL each time to prevent expiration while ticks are active
+        # If no ticks arrive for 10 minutes, the entire hash expires
+        pipe.expire('ticks', 600)
         
         # Execute ALL commands at once (single network call)
         pipe.execute()
